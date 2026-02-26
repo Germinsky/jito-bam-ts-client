@@ -1,0 +1,23 @@
+{
+  "name": "jito-bam-ts-client",
+  "version": "1.0.0",
+  "description": "TypeScript client for Jito BAM private transaction submission with dynamic tip calculation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "example": "npx ts-node src/example.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["solana", "jito", "bam", "mev", "tip", "private-transaction"],
+  "author": "digitalprophets",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.1",
+    "typescript": "^5.9.3"
+  }
+}
